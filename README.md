@@ -1,4 +1,4 @@
-# Retail & E-commerce Customer Analytics
+# Axlero — Retail & E-commerce Customer Analytics
 
 An end-to-end customer analytics project using a synthetic retail and e-commerce dataset. The repository brings together data cleaning and exploratory analysis, RFM-based customer segmentation, churn-model evaluation, and interactive business reporting.
 
